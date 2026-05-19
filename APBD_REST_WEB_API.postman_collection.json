@@ -1,0 +1,142 @@
+{
+  "info": {
+    "_postman_id": "d0c744c8-aa21-4822-9468-9ed56978bee9",
+    "name": "APBD_REST_WEB_API",
+    "schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json",
+    "_exporter_id": "20550195"
+  },
+  "item": [
+    {
+      "name": "GET /api/pcs",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5156/api/pcs/",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5156",
+          "path": [
+            "api",
+            "pcs",
+            ""
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "GET /api/pcs/{id}/components",
+      "request": {
+        "method": "GET",
+        "header": [],
+        "url": {
+          "raw": "http://localhost:5156/api/pcs/1/components",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5156",
+          "path": [
+            "api",
+            "pcs",
+            "1",
+            "components"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "POST /api/pcs",
+      "request": {
+        "method": "POST",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Office X\",\r\n    \"weight\": 4.2,\r\n    \"warranty\": 24,\r\n    \"createdAt\": \"2026-05-08T09:00:00\",\r\n    \"stock\": 12\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5156/api/pcs",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5156",
+          "path": [
+            "api",
+            "pcs"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "PUT /api/pcs/{id}",
+      "request": {
+        "method": "PUT",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Office S\",\r\n    \"weight\": 4.2,\r\n    \"warranty\": 24,\r\n    \"createdAt\": \"2026-05-08T09:00:00\",\r\n    \"stock\": 12\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5156/api/pcs/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5156",
+          "path": [
+            "api",
+            "pcs",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    },
+    {
+      "name": "DELETE /api/pcs/{id}",
+      "request": {
+        "method": "DELETE",
+        "header": [],
+        "body": {
+          "mode": "raw",
+          "raw": "{\r\n    \"name\": \"Office S\",\r\n    \"weight\": 4.2,\r\n    \"warranty\": 24,\r\n    \"createdAt\": \"2026-05-08T09:00:00\",\r\n    \"stock\": 12\r\n}",
+          "options": {
+            "raw": {
+              "language": "json"
+            }
+          }
+        },
+        "url": {
+          "raw": "http://localhost:5156/api/pcs/1",
+          "protocol": "http",
+          "host": [
+            "localhost"
+          ],
+          "port": "5156",
+          "path": [
+            "api",
+            "pcs",
+            "1"
+          ]
+        }
+      },
+      "response": []
+    }
+  ]
+}

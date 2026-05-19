@@ -1,0 +1,37 @@
+@APBD_REST_WEB_API_HostAddress = http://localhost:5156
+
+###
+GET {{APBD_REST_WEB_API_HostAddress}}/api/pcs/
+Accept: application/json
+
+###
+GET {{APBD_REST_WEB_API_HostAddress}}/api/pcs/1/components
+Accept: application/json
+
+###
+POST {{APBD_REST_WEB_API_HostAddress}}/api/pcs
+Content-Type: application/json
+
+{
+  "name": "Office X",
+  "weight": 4.2,
+  "warranty": 24,
+  "createdAt": "2026-05-08T09:00:00",
+  "stock": 12
+}
+
+###
+PUT {{APBD_REST_WEB_API_HostAddress}}/api/pcs/1
+Content-Type: application/json
+
+{
+  "name": "Office S",
+  "weight": 4.2,
+  "warranty": 24,
+  "createdAt": "2026-05-08T09:00:00",
+  "stock": 12
+}
+
+###
+DELETE {{APBD_REST_WEB_API_HostAddress}}/api/pcs/1
+Accept: application/json
